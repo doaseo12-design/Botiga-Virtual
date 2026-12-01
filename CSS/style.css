@@ -1,0 +1,47 @@
+body{
+    margin: 0px;
+    background-color: #f3f4f6;
+}
+
+/* Barra de busqueda */
+header{
+    background-color: #202738;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+header h1{
+    color: white;
+}
+
+header h1 span{
+    color: orangered;
+}
+
+header h3{
+    color: white;
+}
+
+header h1, header h3{
+    margin: 0px;
+}
+
+.barra-horitzontal{
+    background-color: #383e52;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 20px;
+    padding: 10px 20px;
+}
+
+.barra-horitzontal h3{
+    margin: 0px;
+    color: #949eb0;
+}
+
+a{
+    text-decoration: none;
+}
