@@ -1,11 +1,22 @@
+:root {
+    --color-principal: #202738;
+    --color-secundario: #383e52;
+    --color-acento: orangered;
+    --color-fondo: #f3f4f6;
+}
+
 body{
+    display: flex;
     margin: 0px;
-    background-color: #f3f4f6;
+    min-height: 100vh;
+    flex-direction: column;
+    background-color: var(--color-fondo);
+    font-family: Arial, sans-serif;
 }
 
 /* Barra de busqueda */
 header{
-    background-color: #202738;
+    background-color: var(--color-principal);
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -17,7 +28,7 @@ header h1{
 }
 
 header h1 span{
-    color: orangered;
+    color: var(--color-acento);
 }
 
 header h3{
@@ -29,7 +40,7 @@ header h1, header h3{
 }
 
 .barra-horitzontal{
-    background-color: #383e52;
+    background-color: var(--color-secundario);
     display: flex;
     justify-content: flex-start;
     align-items: center;
@@ -44,4 +55,108 @@ header h1, header h3{
 
 a{
     text-decoration: none;
+}
+
+/* Panel principal */
+.panel-principal{
+    background: linear-gradient(135deg, #202738, #3d4455);
+    color: white;
+    margin: 20px;
+    padding: 48px 32px;
+    border-radius: 10px;
+}
+
+.panel-principal h4{
+    background-color: var(--color-acento);
+    width: fit-content;
+    padding: 5px 15px;
+    border-radius: 20px;
+    margin: 0px;
+}
+
+.panel-principal h1{
+    font-size: 40px;
+    max-width: 500px;
+}
+
+.panel-principal a {
+    background-color:  var(--color-acento);
+    color: white;
+    padding: 15px 25px;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+.ventajas{
+    display: flex;
+    background-color: white;
+    text-align: center;
+    gap: 20px;
+    padding: 20px;
+    justify-content: space-evenly;
+    border-radius: 10px;
+    margin: 20px;
+    font-weight: bold;
+}
+
+.panel-principal, .ventajas {
+    width: 100%;
+    max-width: 1100px;
+    box-sizing: border-box;
+    margin: 15px auto;
+}
+
+.categories{
+    width: 100%;
+    max-width: 1100px;
+    margin: 15px auto;
+}
+
+.categories h2 {
+    margin: 0 0 15px 0;
+}
+
+.contenedor{
+    display: inline-flex;
+    background-color: white;
+    flex-direction: column;
+    border-radius: 10px;
+    padding: 20px;
+    align-items: center;
+    justify-content: center;
+    align-self: flex-start;
+}
+
+.contenedor a{
+    background-color: var(--color-principal);
+    color: var(--color-acento);
+    border-radius: 50%;
+    display: flex;
+    width: 60px;
+    height: 60px;
+    align-items: center;
+    justify-content: center;
+}
+
+.contenedor p{
+    margin: 0px;
+    padding: 10px 0px;
+}
+
+/* Footer */
+footer{
+    background-color: var(--color-principal);
+    color: #949eb0;
+    padding: 15px 30px;
+    margin-top: auto;
+}
+
+footer hr {
+    border: none;
+    border-top: 1px solid #495163;
+    margin: 0 0 15px 0;
+}
+
+footer p {
+    margin: 0;
 }
